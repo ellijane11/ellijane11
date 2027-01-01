@@ -3,13 +3,9 @@
   <img src="assets/top.svg" width="100%" alt="" />
 </picture>
 
-<h2 align="center">hi, i'm ________</h2>
+<h2 align="center">hi, i'm ellie</h2>
 
-<!-- bio goes here -->
-<p align="center">
-________________________________<br />
-________________________________
-</p>
+<p align="center">just a girl building silly little apps and occasionally something useful</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
