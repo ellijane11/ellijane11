@@ -3,7 +3,7 @@
   <img src="assets/top.svg" width="100%" alt="" />
 </picture>
 
-<h2 align="center">hi, i'm ellie</h2>
+<h2 align="center">hi, i'm Ellie</h2>
 
 <p align="center">just a girl building silly little apps and occasionally something useful</p>
 
