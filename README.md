@@ -7,6 +7,11 @@
 
 <p align="center">just a girl building silly little apps and occasionally something useful</p>
 
+<p align="center">
+<a href="https://www.linkedin.com/in/shivaani-b-a1666a324/"><img src="assets/link-linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:shivaaanib@gmail.com"><img src="assets/link-email.svg" alt="Email" /></a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
   <img src="assets/divider.svg" width="100%" alt="" />
