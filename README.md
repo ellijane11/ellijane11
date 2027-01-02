@@ -9,7 +9,7 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/shivaani-b-a1666a324/"><img src="assets/link-linkedin.svg" alt="LinkedIn" /></a>
-<a href="mailto:shivaaanib@gmail.com"><img src="assets/link-email.svg" alt="Email" /></a>
+<a href="mailto:shivaani.dev@gmail.com"><img src="assets/link-email.svg" alt="Email" /></a>
 </p>
 
 <picture>
